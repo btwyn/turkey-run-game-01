@@ -1,8 +1,8 @@
 # Gobble Dash — A Turkey's Great Escape
 
-[![make.fun bounty](https://make.fun/bounty/turkey-run-game-01/badge.svg)](https://make.fun/bounty/turkey-run-game-01)
-[![make.fun entry](https://make.fun/bounty/turkey-run-game-01/entry/btwyn/badge.svg)](https://make.fun/bounty/turkey-run-game-01)
-[![play](https://make.fun/bounty/turkey-run-game-01/play/btwyn/badge.svg)](https://make.fun/bounty/turkey-run-game-01)
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/btwyn/turkey-run-game-01/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/btwyn/turkey-run-game-01/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
 Thanksgiving is coming — and you're dinner. **Gobble Dash** is a fast, juicy
 side-view farmyard escape runner: a panicked turkey sprints down a dirt path
